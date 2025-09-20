@@ -2,7 +2,7 @@ import React from "react";
 import { RiMoreLine } from "react-icons/ri";
 import user from "../assets/user.png";
 
-const Card = ({ title, desc, tags, author, rating }) => {
+const Card = ({ title, description, tags, author, rating }) => {
   return (
     <div className="bg-white rounded-2xl shadow-sm p-4 border hover:border-sky-500 flex flex-col gap-4 cursor-pointer">
       <div className="flex justify-between">
@@ -14,7 +14,7 @@ const Card = ({ title, desc, tags, author, rating }) => {
       </div>
 
       <div className="text-sm text-gray-500 flex flex-col gap-4">
-        <p>{desc}</p>
+        <p>{description}</p>
         <p>{tags.join(", ")}</p>
       </div>
 

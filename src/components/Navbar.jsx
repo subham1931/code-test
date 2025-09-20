@@ -31,18 +31,16 @@ const Navbar = () => {
           </div>
 
           <div className="flex items-center gap-3">
-            <div className="flex items-center gap-3">
-              <button className="hidden md:flex items-center gap-1 px-4 py-2 rounded-lg bg-purple-600 text-white text-sm hover:bg-purple-600/75 cursor-pointer">
-                <MdOutlineExplore size={20} />
-                Explore
-              </button>
-              <button className="hidden md:flex items-center gap-1 px-4 py-2 rounded-lg bg-sky-400 text-white text-sm hover:bg-sky-400/75 cursor-pointer">
-                <FiPlus size={20} />
-                Create
-              </button>
-              <div className="w-9 h-9 rounded-full bg-gray-200 hover:bg-gray-200/75 flex items-center justify-center text-sm font-medium cursor-pointer">
-                <CiUser size={25} />
-              </div>
+            <button className="hidden md:flex items-center gap-1 px-4 py-2 rounded-lg bg-purple-600 text-white text-sm hover:bg-purple-600/75 cursor-pointer">
+              <MdOutlineExplore size={20} />
+              Explore
+            </button>
+            <button className="hidden md:flex items-center gap-1 px-4 py-2 rounded-lg bg-sky-400 text-white text-sm hover:bg-sky-400/75 cursor-pointer">
+              <FiPlus size={20} />
+              Create
+            </button>
+            <div className="w-9 h-9 rounded-full bg-gray-200 hover:bg-gray-200/75 flex items-center justify-center text-sm font-medium cursor-pointer">
+              <CiUser size={25} />
             </div>
           </div>
         </div>

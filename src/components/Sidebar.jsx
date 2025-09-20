@@ -10,11 +10,11 @@ import { RiDeleteBinLine } from "react-icons/ri";
 const Sidebar = () => {
   const links = [
     { name: "Home", path: "/",icon: <CiHome  size={22}/>},
-    { name: "My Library", path: "/dashboard" , icon:<CiFolderOn size={22}/>},
-    { name: "Shared With Me", path: "/tasks", icon:<TbUsers size={22}/> },
-    { name: "Bookmarked", path: "/calendar", icon:<CiBookmark size={22}/> },
-    { name: "Recent", path: "/files",icon:<VscHistory size={22}/> },
-    { name: "Trash", path: "/integrations",icon:<RiDeleteBinLine size={22}/> },
+    { name: "My Library", path: "/mylibrary" , icon:<CiFolderOn size={22}/>},
+    { name: "Shared With Me", path: "/shared", icon:<TbUsers size={22}/> },
+    { name: "Bookmarked", path: "/bookmark", icon:<CiBookmark size={22}/> },
+    { name: "Recent", path: "/recent",icon:<VscHistory size={22}/> },
+    { name: "Trash", path: "/trash",icon:<RiDeleteBinLine size={22}/> },
   ];
 
   return (
